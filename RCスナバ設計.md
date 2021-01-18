@@ -40,6 +40,6 @@ C=3*C0=6800pF
                         e^(-3.57)*100=2.8%
 P=C*Vcc^2*f=0.07822695760746774       =>    0805(定格0.1W)を使う
 
-![](RigolDS2Adrainsorce.png)
-![](RigolDS2ASNUBBER.png)
-![](RigolDS20ASNUBBER.png)
+![](images/rc-snubber/RigolDS2Adrainsorce.png)
+![](images/rc-snubber/RigolDS2ASNUBBER.png)
+![](images/rc-snubber/RigolDS20ASNUBBER.png)
