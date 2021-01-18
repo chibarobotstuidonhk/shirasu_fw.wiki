@@ -40,6 +40,10 @@ C=3*C0=6800pF
                         e^(-3.57)*100=2.8%
 P=C*Vcc^2*f=0.07822695760746774       =>    0805(定格0.1W)を使う
 
+# 動作確認
+RCスナバなしで2A流したときのローサイドのドレイン・ソース間電圧
 ![](images/rc-snubber/RigolDS2Adrainsorce.png)
+RCスナバありで2A流したときのローサイドのドレイン・ソース間電圧
 ![](images/rc-snubber/RigolDS2ASNUBBER.png)
+RCスナバありで20A流したときのローサイドのドレイン・ソース間電圧
 ![](images/rc-snubber/RigolDS20ASNUBBER.png)
