@@ -33,8 +33,13 @@ C=3*C0=6800pF
 この時時定数は
 ```
 τ=RC=14ns
-```       =>    1/20k=5000ns
+```       
+=>    1/20k=5000ns
                         5000ns*1%= 50ns
                         50ns/τ=3.57
                         e^(-3.57)*100=2.8%
 P=C*Vcc^2*f=0.07822695760746774       =>    0805(定格0.1W)を使う
+
+![](RigolDS2Adrainsorce.png)
+![](RigolDS2ASNUBBER.png)
+![](RigolDS20ASNUBBER.png)
