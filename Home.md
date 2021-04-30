@@ -15,3 +15,11 @@ Welcome to the shirasu_fw wiki!
 |  電流(定格)[A]  ||20|
 
 # バージョン
+メジャー.マイナー.ビルドのようにバージョンを書く.例)1.1.1
+
+メジャーとマイナーはハードウェアによって決まる.
+ビルドはソフトウェアによって決まる.
+
+したがってv1.1のハードディスクならv1.1.xのファームウェアが書き込める.
+
+- [1.1](https://github.com/chibarobotstuidonhk/shirasu_fw/releases/tag/1.1)
