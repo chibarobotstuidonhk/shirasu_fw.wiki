@@ -20,6 +20,7 @@ Welcome to the shirasu_fw wiki!
 メジャーとマイナーはハードウェアによって決まる.
 ビルドはソフトウェアによって決まる.
 
-したがってv1.1のハードディスクならv1.1.xのファームウェアが書き込める.
+したがってv1.1のハードウェアならv1.1.xのファームウェアが書き込める.
 
-- [1.1](https://github.com/chibarobotstuidonhk/shirasu_fw/releases/tag/1.1)
+- [1.1](https://github.com/chibarobotstuidonhk/shirasu_fw/tree/ver1.1)
+- [1.2](https://github.com/chibarobotstuidonhk/shirasu_fw/tree/ver1.2)
